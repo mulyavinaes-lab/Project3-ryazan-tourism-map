@@ -3,7 +3,7 @@
 Интерактивная веб-карта туристических объектов Рязани, построенная на **Folium**.
 
 ## Ссылка на карту
-https://mulyavinaes-lab.github.io/Project3-ryazan-tourism-map/index.html
+https://mulyavinaes-lab.github.io/Project3-ryazan-tourism-map/
 
 ## О работе
 Карта показывает туристический потенциал Рязани через четыре тематических слоя
